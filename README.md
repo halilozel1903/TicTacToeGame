@@ -8,7 +8,9 @@
 
 Tic tac toe for iPhone and iPad, against the computer or a friend.
 
-<!-- shots -->
+| Your turn | Hard | Friend |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/game.png" width="220" alt="Your turn"> | <img src="docs/screenshots/result.png" width="220" alt="Hard"> | <img src="docs/screenshots/friend.png" width="220" alt="Friend"> |
 
 ## Features
 
